@@ -70,7 +70,7 @@ Whether I'm writing Go backends, building frontends with SvelteKit, developing d
       <sub><b>Firebase</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/directus.png" style="background-color: #ffffff;" width="64" height="64" alt="Directus" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/directus.png" width="64" height="64" alt="Directus" style="background-color: white;" /><br>
       <sub><b>Directus</b></sub>
     </td>
   </tr>

@@ -70,7 +70,7 @@ Whether I'm writing Go backends, building frontends with SvelteKit, developing d
       <sub><b>Firebase</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/directus.png" width="64" height="64" alt="Directus" style="background-color: white;" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/directus-light.png" width="64" height="64" alt="Directus" /><br>
       <sub><b>Directus</b></sub>
     </td>
   </tr>
@@ -119,7 +119,7 @@ Whether I'm writing Go backends, building frontends with SvelteKit, developing d
       <sub><b>Amazon S3</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/minio.png" width="64" height="64" alt="Minio" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/minio-light.png" width="64" height="64" alt="Minio" /><br>
       <sub><b>Minio</b></sub>
     </td>
   </tr>
@@ -130,7 +130,7 @@ Whether I'm writing Go backends, building frontends with SvelteKit, developing d
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/docker.png" width="64" height="64" alt="Docker" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/docker-2017.png" width="64" height="64" alt="Docker" /><br>
       <sub><b>Docker</b></sub>
     </td>
     <td align="center" width="96">
@@ -142,7 +142,7 @@ Whether I'm writing Go backends, building frontends with SvelteKit, developing d
       <sub><b>Linux</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/tailscale.png" width="64" height="64" alt="Tailscale" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/tailscale-light.png" width="64" height="64" alt="Tailscale" /><br>
       <sub><b>Tailscale</b></sub>
     </td>
     <td align="center" width="96">
@@ -171,7 +171,7 @@ Whether I'm writing Go backends, building frontends with SvelteKit, developing d
       <sub><b>Git</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/github.png" width="64" height="64" alt="GitHub" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/github-light.png" width="64" height="64" alt="GitHub" /><br>
       <sub><b>GitHub</b></sub>
     </td>
     <td align="center" width="96">
